@@ -4,7 +4,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [unreleased]
+## [v2.3.6] - unreleased
+
+### Fixed
+- `metadata.php` reports the released version again (it still said 1.0.1)
+
+## [v2.3.5] - 2026-05-09
+
+### Changed
+- automate the release procedure (exclude `.next-bump` from dist archives)
+
+## [v2.3.4] - 2023-04-25
+
+### Changed
+- re-tag of v1.0.1 on the 2.3.x line (identical code; metadata.php still said 1.0.1 from here on)
 
 ## [v1.0.1] - 2023-04-25
 
